@@ -26,6 +26,12 @@
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c1708ad0-49b9-4fb7-b46a-add64e5f6003"
+      }
+    },
+    "owner": "sanjeevi1908"
   }
 }
